@@ -1,0 +1,16 @@
+# System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Temporary / OS
+tmp/
+temp/
+$RECYCLE.BIN/
+
+
